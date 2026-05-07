@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Your Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🛒 Your Cart</h1>
+    <button onclick="goBack()">⬅ Back to Store</button>
+  </header>
+
+  <!-- 📦 CART ITEMS -->
+  <section id="cart-container"></section>
+
+  <!-- 💰 TOTAL -->
+  <h2 id="total" style="text-align:center; color:#f5e6d3;"></h2>
+
+  <!-- 🔥 FIREBASE SDK -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+  <script src="cart.js"></script>
+</body>
+</html>

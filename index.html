@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1> Book Store</h1>
+    <div>
+      <button onclick="filterBooks('all')">All</button>
+      <button onclick="filterBooks('novel')">Novels</button>
+      <button onclick="filterBooks('poetry')">Poetry</button>
+      <button onclick="filterBooks('fiction')">Fiction</button>
+    </div>
+    <button onclick="viewCart()">Cart (<span id="cart-count">0</span>)</button>
+  </header>
+
+  <section id="books-container"></section>
+
+  <!-- ❌ OLD CART MODAL (ab use nahi ho raha) -->
+  <!-- isay rehne bhi de sakti ho ya delete kar do -->
+  <div id="cart-modal" class="hidden">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <button onclick="closeCart()">Close</button>
+  </div>
+
+  <!-- 🔥 FIREBASE SDK (VERY IMPORTANT) -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+  <!-- 👉 TUMHARA SCRIPT -->
+  <script src="script.js"></script>
+
+</body>
+</html>
